@@ -1,0 +1,11 @@
+{
+  "appId": "com.aura.music",
+  "appName": "Aura Music",
+  "webDir": "www",
+  "backgroundColor": "#070510",
+  "android": {
+    "backgroundColor": "#070510",
+    "useLegacyBridge": true,
+    "allowMixedContent": false
+  }
+}
