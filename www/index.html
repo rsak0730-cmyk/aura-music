@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#070510">
+<title>Aura Music</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div class="aurora" aria-hidden="true">
+    <i class="b1"></i><i class="b2"></i><i class="b3"></i>
+    <svg class="swirl s1" viewBox="0 0 400 300" preserveAspectRatio="none"><path d="M-20 220C60 120 120 260 210 160S350 80 430 150" /><path d="M-20 250C80 170 140 280 230 190S360 120 430 190" /></svg>
+    <svg class="swirl s2" viewBox="0 0 400 300" preserveAspectRatio="none"><path d="M-20 90C70 20 150 140 240 60S360 10 430 70" /><path d="M-20 120C90 60 160 170 250 90S370 50 430 100" /></svg>
+  </div>
+
+  <section class="view" id="v-home"></section>
+  <section class="view" id="v-search"></section>
+  <section class="view" id="v-library"></section>
+  <section class="view" id="v-premium"></section>
+
+  <div id="mini"></div>
+  <nav id="tabbar" class="glass">
+    <i class="ind"></i>
+    <button class="tab rip" data-act="tab" data-v="home"><span></span><b>Home</b></button>
+    <button class="tab rip" data-act="tab" data-v="search"><span></span><b>Search</b></button>
+    <button class="tab rip" data-act="tab" data-v="library"><span></span><b>Your Library</b></button>
+    <button class="tab rip" data-act="tab" data-v="premium"><span></span><b>Premium</b></button>
+  </nav>
+
+  <div id="pages"></div>
+  <div id="sheet"></div>
+  <div id="modal"></div>
+  <div id="toast"></div>
+</div>
+
+<input type="file" id="fileAudio" accept="audio/*,.mp3,.m4a,.aac,.wav,.flac,.ogg,.opus" multiple hidden>
+<input type="file" id="fileLrc" accept=".lrc,.txt,text/plain" hidden>
+<input type="file" id="fileCover" accept="image/*" hidden>
+
+<script src="js/core.js"></script>
+<script src="js/player.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
