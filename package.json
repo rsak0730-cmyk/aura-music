@@ -2,15 +2,18 @@
   "name": "aura-music",
   "version": "1.0.0",
   "private": true,
-  "description": "Offline liquid-glass music player for Android",
+  "description": "Aura Music - offline liquid-glass music player (Capacitor, Android)",
   "scripts": {
-    "android:patch": "node scripts/patch-android.js"
+    "android:add": "cap add android",
+    "sync": "cap sync android"
   },
   "dependencies": {
-    "@capacitor/android": "^7.4.3",
-    "@capacitor/core": "^7.4.3"
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/status-bar": "^6.0.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.4.3"
+    "@capacitor/cli": "^6.1.2"
   }
 }
